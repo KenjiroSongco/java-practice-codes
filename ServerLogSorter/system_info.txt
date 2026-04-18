@@ -1,0 +1,3 @@
+[INFO] Server started successfully on port 8080.
+[INFO] Database connection established.
+[INFO] User Kenjiro successfully authenticated.

@@ -1,0 +1,5 @@
+[INFO] Server started successfully on port 8080.
+[INFO] Database connection established.
+[ERROR] Timeout exception at endpoint /api/users.
+[INFO] User Kenjiro successfully authenticated.
+[ERROR] NullPointerException in module DataParser.

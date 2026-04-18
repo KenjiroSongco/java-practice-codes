@@ -1,0 +1,2 @@
+[ERROR] Timeout exception at endpoint /api/users.
+[ERROR] NullPointerException in module DataParser.
