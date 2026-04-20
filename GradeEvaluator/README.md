@@ -33,5 +33,5 @@ Steps:
 
 1. Navigate to the project directory in your terminal
 2. Compile the Java file (javac gradeEvaluator.java)
-3. Run the program and pass the input file name as argument (java gradeEvaluator file\_name.txt)
+3. Run the program and pass the input file name as argument (java gradeEvaluator file_name.txt)
 

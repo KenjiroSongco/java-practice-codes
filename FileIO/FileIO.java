@@ -64,7 +64,8 @@ public class FileIO{
 >>parse int
 >iterate by 1
 
-
+	BufferedInputStream bis = new BufferedInputStream(new FileInputStream("sample input file"));
+	BufferedOutputStream bos = new BufferedOutputStream(new FileOutputStream("sample output file"));
 
 
 */
